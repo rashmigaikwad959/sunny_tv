@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19",
+  "note": "Candidate streams from the community iptv-org index. None were tested live by the author. Edit/remove entries freely.",
+  "channels": [
+    {
+      "id": "aajtak-hd",
+      "name": "Aaj Tak HD",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "fallbackUrls": [
+        "https://feeds.intoday.in/aajtak/api/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host feeds.intoday.in (India Today Group)",
+      "verifiedAt": null
+    },
+    {
+      "id": "india-today",
+      "name": "India Today",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8",
+      "fallbackUrls": [
+        "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host indiatodaylive.akamaized.net (marked not 24/7 upstream)",
+      "verifiedAt": null
+    },
+    {
+      "id": "abp-news",
+      "name": "ABP News",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8",
+      "fallbackUrls": [
+        "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; ABP-named CDN hosts",
+      "verifiedAt": null
+    },
+    {
+      "id": "cnn-news18",
+      "name": "CNN-News18",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host n18syndication (Network18)",
+      "verifiedAt": null
+    },
+    {
+      "id": "news18-india",
+      "name": "News18 India",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host n18syndication (Network18)",
+      "verifiedAt": null
+    },
+    {
+      "id": "cnbc-tv18",
+      "name": "CNBC-TV18",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host n18syndication (Network18)",
+      "verifiedAt": null
+    },
+    {
+      "id": "cnbc-awaaz",
+      "name": "CNBC Awaaz",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host n18syndication (Network18)",
+      "verifiedAt": null
+    },
+    {
+      "id": "ndtv-24x7",
+      "name": "NDTV 24x7",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8",
+      "fallbackUrls": [
+        "https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8",
+        "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; NDTV-named akamaized hosts",
+      "verifiedAt": null
+    },
+    {
+      "id": "ndtv-india",
+      "name": "NDTV India",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8",
+      "fallbackUrls": [
+        "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; NDTV-named akamaized hosts",
+      "verifiedAt": null
+    },
+    {
+      "id": "republic-tv",
+      "name": "Republic TV",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; Samsung TV Plus FAST feed (amagi)",
+      "verifiedAt": null
+    },
+    {
+      "id": "india-tv",
+      "name": "India TV",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8",
+      "fallbackUrls": [
+        "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; India TV-named hosts",
+      "verifiedAt": null
+    },
+    {
+      "id": "tv9-bharatvarsh",
+      "name": "TV9 Bharatvarsh",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8",
+      "fallbackUrls": [
+        "https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c2-amgplt0844/playlist.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; TV9 amagi playout",
+      "verifiedAt": null
+    },
+    {
+      "id": "wion",
+      "name": "WION",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
+      "fallbackUrls": [
+        "https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8"
+      ],
+      "logo": null,
+      "trust": "community",
+      "source": "iptv-org/iptv streams/in.m3u; host not clearly broadcaster-named",
+      "verifiedAt": null
+    },
+    {
+      "id": "zee-news",
+      "name": "Zee News",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://dt3lrqnyx3dks.cloudfront.net/index.m3u8",
+      "fallbackUrls": [
+        "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8"
+      ],
+      "logo": null,
+      "trust": "community",
+      "source": "iptv-org/iptv streams/in.m3u; host not clearly broadcaster-named",
+      "verifiedAt": null
+    },
+    {
+      "id": "sansad-tv",
+      "name": "Sansad TV",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host playhls.media.nic.in (Govt of India NIC)",
+      "verifiedAt": null
+    },
+    {
+      "id": "dd-news",
+      "name": "DD News",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/117/117_0.m3u8",
+      "fallbackUrls": [
+        "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air DD channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "news18-lokmat",
+      "name": "News18 Lokmat",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host n18syndication (Network18)",
+      "verifiedAt": null
+    },
+    {
+      "id": "ndtv-marathi",
+      "name": "NDTV Marathi",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8",
+      "fallbackUrls": [
+        "https://janya-ndtv.akamaized.net/ptnr-monitoring/vglive-sk-238731/ndtvmarathi_1500k.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; NDTV-named akamaized host",
+      "verifiedAt": null
+    },
+    {
+      "id": "tv9-marathi",
+      "name": "TV9 Marathi",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8",
+      "fallbackUrls": [
+        "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; TV9 amagi playout",
+      "verifiedAt": null
+    },
+    {
+      "id": "zee-24-taas",
+      "name": "Zee 24 Taas",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "community",
+      "source": "iptv-org/iptv streams/in.m3u; host not clearly broadcaster-named",
+      "verifiedAt": null
+    },
+    {
+      "id": "jai-maharashtra",
+      "name": "Jai Maharashtra",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "community",
+      "source": "iptv-org/iptv streams/in.m3u; host not clearly broadcaster-named",
+      "verifiedAt": null
+    },
+    {
+      "id": "abp-majha",
+      "name": "ABP Majha",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://mumbai-edge.smartplaytv.in/ABPMajha/index.m3u8",
+      "fallbackUrls": [
+        "https://cdn.pishow.tv/ott/live/471/master.m3u8",
+        "https://fta.ektv.in/live/418/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "saam-tv",
+      "name": "Saam TV",
+      "category": "news",
+      "language": "marathi",
+      "streamUrl": "https://streams.tangotv.in/SAAMTV/ORIGIN/index.m3u8",
+      "fallbackUrls": [
+        "https://fta.ektv.in/live/650/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "dd-national",
+      "name": "DD National",
+      "category": "entertainment",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/15/master.m3u8",
+      "fallbackUrls": [
+        "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air DD channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "dd-sahyadri",
+      "name": "DD Sahyadri",
+      "category": "entertainment",
+      "language": "marathi",
+      "streamUrl": "https://fta.ektv.in/live/187/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air DD channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "9x-jhakaas",
+      "name": "9X Jhakaas",
+      "category": "entertainment",
+      "language": "marathi",
+      "streamUrl": "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8",
+      "fallbackUrls": [
+        "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; 9X Media Samsung TV Plus FAST feed",
+      "verifiedAt": null
+    },
+    {
+      "id": "9x-jalwa",
+      "name": "9X Jalwa",
+      "category": "entertainment",
+      "language": "hindi",
+      "streamUrl": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; 9X Media playout",
+      "verifiedAt": null
+    },
+    {
+      "id": "shemaroo-tv",
+      "name": "Shemaroo TV",
+      "category": "entertainment",
+      "language": "hindi",
+      "streamUrl": "https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host shemaroo.com",
+      "verifiedAt": null
+    },
+    {
+      "id": "shemaroo-umang",
+      "name": "Shemaroo Umang",
+      "category": "entertainment",
+      "language": "hindi",
+      "streamUrl": "https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host shemaroo.com",
+      "verifiedAt": null
+    },
+    {
+      "id": "shemaroo-marathi-bana",
+      "name": "Shemaroo Marathi Bana",
+      "category": "entertainment",
+      "language": "marathi",
+      "streamUrl": "https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; host shemaroo.com",
+      "verifiedAt": null
+    },
+    {
+      "id": "dangal-tv",
+      "name": "Dangal TV",
+      "category": "entertainment",
+      "language": "hindi",
+      "streamUrl": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; Dangal-named akamaized host",
+      "verifiedAt": null
+    },
+    {
+      "id": "ndtv-good-times",
+      "name": "NDTV Good Times",
+      "category": "entertainment",
+      "language": "english",
+      "streamUrl": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
+      "fallbackUrls": [
+        "https://d2gvyg6lvauoko.cloudfront.net/230226/ndtvgoodtimes/chunks.m3u8"
+      ],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; Samsung TV Plus FAST feed (amagi)",
+      "verifiedAt": null
+    },
+    {
+      "id": "fakt-marathi",
+      "name": "Fakt Marathi",
+      "category": "entertainment",
+      "language": "marathi",
+      "streamUrl": "https://fta.ektv.in/live/188/master.m3u8",
+      "fallbackUrls": [
+        "https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "the-movie-club",
+      "name": "The Movie Club",
+      "category": "movies",
+      "language": "english",
+      "streamUrl": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; Samsung TV Plus FAST feed",
+      "verifiedAt": null
+    },
+    {
+      "id": "b4u-movies",
+      "name": "B4U Movies",
+      "category": "movies",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/43/43_0.m3u8",
+      "fallbackUrls": [
+        "https://cdn.pishow.tv/ott/live/419/master.m3u8",
+        "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "b4u-kadak",
+      "name": "B4U Kadak",
+      "category": "movies",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/44/44_0.m3u8",
+      "fallbackUrls": [
+        "https://cdn.pishow.tv/ott/live/227/master.m3u8",
+        "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "goldmines-movies",
+      "name": "Goldmines Movies",
+      "category": "movies",
+      "language": "hindi",
+      "streamUrl": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8",
+      "fallbackUrls": [
+        "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "manoranjan-movies",
+      "name": "Manoranjan Movies",
+      "category": "movies",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/47/47_0.m3u8",
+      "fallbackUrls": [
+        "https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "dd-sports",
+      "name": "DD Sports",
+      "category": "sports",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/64/64_0.m3u8",
+      "fallbackUrls": [
+        "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air DD channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "9xm",
+      "name": "9XM",
+      "category": "music",
+      "language": "hindi",
+      "streamUrl": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; 9X Media playout",
+      "verifiedAt": null
+    },
+    {
+      "id": "yrf-music",
+      "name": "YRF Music",
+      "category": "music",
+      "language": "hindi",
+      "streamUrl": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; Xiaomi FAST feed (amagi)",
+      "verifiedAt": null
+    },
+    {
+      "id": "shemaroo-filmi-gaane",
+      "name": "Shemaroo Filmi Gaane",
+      "category": "music",
+      "language": "hindi",
+      "streamUrl": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; Shemaroo path on runn.tv CDN",
+      "verifiedAt": null
+    },
+    {
+      "id": "b4u-music",
+      "name": "B4U Music",
+      "category": "music",
+      "language": "hindi",
+      "streamUrl": "https://fta.ektv.in/live/157/master.m3u8",
+      "fallbackUrls": [
+        "https://cdn.pishow.tv/ott/live/415/master.m3u8",
+        "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "sangeet-marathi",
+      "name": "Sangeet Marathi",
+      "category": "music",
+      "language": "marathi",
+      "streamUrl": "https://fta.ektv.in/live/712/master.m3u8",
+      "fallbackUrls": [
+        "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8"
+      ],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    }
+  ]
+}
