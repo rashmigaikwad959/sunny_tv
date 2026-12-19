@@ -22,9 +22,9 @@
       "name": "India Today",
       "category": "news",
       "language": "english",
-      "streamUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8",
+      "streamUrl": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8",
       "fallbackUrls": [
-        "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8"
+        "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8"
       ],
       "logo": null,
       "trust": "official",
@@ -169,7 +169,10 @@
       "language": "english",
       "streamUrl": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
       "fallbackUrls": [
-        "https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8"
+        "https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8",
+        "https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8",
+        "https://d7x8z4yuq42qn.cloudfront.net/index_2.m3u8",
+        "https://d7x8z4yuq42qn.cloudfront.net/index_5.m3u8"
       ],
       "logo": null,
       "trust": "community",
@@ -183,7 +186,10 @@
       "language": "hindi",
       "streamUrl": "https://dt3lrqnyx3dks.cloudfront.net/index.m3u8",
       "fallbackUrls": [
-        "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8"
+        "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8",
+        "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeenews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8744f9fb-d696-4204-9795-5215ad930c39/main.m3u8",
+        "https://fta.ektv.in/live/294/master.m3u8",
+        "https://mumt07.tangotv.in/zHjX9OFlZEENEWS/index.m3u8"
       ],
       "logo": null,
       "trust": "community",
@@ -209,7 +215,8 @@
       "language": "hindi",
       "streamUrl": "https://fta.ektv.in/live/117/117_0.m3u8",
       "fallbackUrls": [
-        "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8",
+        "https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -262,7 +269,9 @@
       "category": "news",
       "language": "marathi",
       "streamUrl": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8",
-      "fallbackUrls": [],
+      "fallbackUrls": [
+        "https://streams.tangotv.in/ZEE24TAAS/ORIGIN/index.m3u8"
+      ],
       "logo": null,
       "trust": "community",
       "source": "iptv-org/iptv streams/in.m3u; host not clearly broadcaster-named",
@@ -288,7 +297,9 @@
       "streamUrl": "https://mumbai-edge.smartplaytv.in/ABPMajha/index.m3u8",
       "fallbackUrls": [
         "https://cdn.pishow.tv/ott/live/471/master.m3u8",
-        "https://fta.ektv.in/live/418/master.m3u8"
+        "https://fta.ektv.in/live/418/master.m3u8",
+        "https://mumt05.tangotv.in/87NeALx2ABPMAJHA/index.m3u8",
+        "https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -316,7 +327,8 @@
       "language": "hindi",
       "streamUrl": "https://fta.ektv.in/live/15/master.m3u8",
       "fallbackUrls": [
-        "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8",
+        "https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -457,7 +469,8 @@
       "streamUrl": "https://fta.ektv.in/live/43/43_0.m3u8",
       "fallbackUrls": [
         "https://cdn.pishow.tv/ott/live/419/master.m3u8",
-        "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
+        "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+        "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -472,7 +485,9 @@
       "streamUrl": "https://fta.ektv.in/live/44/44_0.m3u8",
       "fallbackUrls": [
         "https://cdn.pishow.tv/ott/live/227/master.m3u8",
-        "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
+        "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8",
+        "https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8",
+        "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -486,7 +501,8 @@
       "language": "hindi",
       "streamUrl": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8",
       "fallbackUrls": [
-        "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8"
+        "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
+        "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -512,10 +528,12 @@
       "name": "DD Sports",
       "category": "sports",
       "language": "hindi",
-      "streamUrl": "https://fta.ektv.in/live/64/64_0.m3u8",
+      "streamUrl": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
       "fallbackUrls": [
+        "https://fta.ektv.in/live/280/master.m3u8",
         "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+        "https://fta.ektv.in/live/64/64_0.m3u8",
+        "https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -566,7 +584,9 @@
       "streamUrl": "https://fta.ektv.in/live/157/master.m3u8",
       "fallbackUrls": [
         "https://cdn.pishow.tv/ott/live/415/master.m3u8",
-        "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8"
+        "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8",
+        "https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8",
+        "https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8"
       ],
       "logo": null,
       "trust": "relay",
@@ -585,6 +605,30 @@
       "logo": null,
       "trust": "relay",
       "source": "iptv-org/iptv streams/in.m3u; third-party relay of free-to-air channel",
+      "verifiedAt": null
+    },
+    {
+      "id": "ndtv-profit",
+      "name": "NDTV Profit",
+      "category": "news",
+      "language": "english",
+      "streamUrl": "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "official",
+      "source": "iptv-org/iptv streams/in.m3u; NDTV-named akamaized host",
+      "verifiedAt": null
+    },
+    {
+      "id": "news-nation",
+      "name": "News Nation",
+      "category": "news",
+      "language": "hindi",
+      "streamUrl": "https://nn-nextg.originein.in/nntv/national/master_nnna_nextg.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "community",
+      "source": "iptv-org/iptv streams/in.m3u; host originein.in",
       "verifiedAt": null
     }
   ]

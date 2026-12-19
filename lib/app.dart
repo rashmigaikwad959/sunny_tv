@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'app_scope.dart';
 import 'catalog.dart';
-import 'home_shell.dart';
+import 'splash_screen.dart';
 import 'user_data.dart';
 
 class SunnyApp extends StatelessWidget {
@@ -18,7 +18,7 @@ class SunnyApp extends StatelessWidget {
         title: 'Sunny TV',
         debugShowCheckedModeBanner: false,
         theme: buildTheme(),
-        home: const HomeShell(),
+        home: const SplashScreen(),
       ),
     );
   }

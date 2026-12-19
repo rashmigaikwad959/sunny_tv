@@ -172,7 +172,9 @@ class _PlayerScreenState extends State<PlayerScreen> {
       _toggleFav();
       return KeyEventResult.handled;
     }
-    if (k == LogicalKeyboardKey.escape || k == LogicalKeyboardKey.goBack) {
+    // Esc is for keyboards only. The remote's Back key is left to Android, which
+    // pops this screen once. Handling it here as well made Back exit the app.
+    if (k == LogicalKeyboardKey.escape) {
       Navigator.of(context).maybePop();
       return KeyEventResult.handled;
     }
