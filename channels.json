@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "note": "Candidate streams from the community iptv-org index. None were tested live by the author. Edit/remove entries freely.",
   "channels": [
     {
@@ -629,6 +629,18 @@
       "logo": null,
       "trust": "community",
       "source": "iptv-org/iptv streams/in.m3u; host originein.in",
+      "verifiedAt": null
+    },
+    {
+      "id": "kabaddi-24x7",
+      "name": "Kabaddi 24x7",
+      "category": "sports",
+      "language": "hindi",
+      "streamUrl": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8",
+      "fallbackUrls": [],
+      "logo": null,
+      "trust": "relay",
+      "source": "iptv-org/iptv streams/in.m3u; third-party relay (tangotv)",
       "verifiedAt": null
     }
   ]

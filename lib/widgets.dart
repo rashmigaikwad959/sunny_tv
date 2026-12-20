@@ -68,6 +68,7 @@ class _ChannelCardState extends State<ChannelCard> {
   Widget build(BuildContext context) {
     final c = widget.channel;
     final fav = AppScope.of(context).user.isFav(c.id);
+    final noAudio = AppScope.of(context).user.isBad(c.id);
     return Focus(
       autofocus: widget.autofocus,
       onKeyEvent: (node, e) {
@@ -97,7 +98,9 @@ class _ChannelCardState extends State<ChannelCard> {
           scale: _focused ? 1.07 : 1.0,
           duration: const Duration(milliseconds: 150),
           curve: Curves.easeOut,
-          child: Column(
+          child: Opacity(
+            opacity: noAudio ? 0.5 : 1.0,
+            child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -156,6 +159,22 @@ class _ChannelCardState extends State<ChannelCard> {
                           ),
                         ),
                       ),
+                      if (noAudio)
+                        Positioned(
+                          left: 8,
+                          top: 8,
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                            decoration: BoxDecoration(
+                              color: const Color(0xFFB3261E),
+                              borderRadius: BorderRadius.circular(6),
+                            ),
+                            child: const Text(
+                              'No audio',
+                              style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
+                            ),
+                          ),
+                        ),
                       if (fav)
                         const Positioned(
                           right: 8,
@@ -178,6 +197,7 @@ class _ChannelCardState extends State<ChannelCard> {
                 ),
               ),
             ],
+          ),
           ),
         ),
       ),

@@ -17,8 +17,14 @@ class CatalogController extends ChangeNotifier {
   String? _raw;
 
   void _set(List<Channel> list) {
-    channels = list;
-    byId = {for (final c in list) c.id: c};
+    // Marathi, then Hindi, then English; original catalog order kept within each.
+    final order = {for (var i = 0; i < list.length; i++) list[i].id: i};
+    final sorted = [...list]..sort((a, b) {
+        final r = langRank(a.language) - langRank(b.language);
+        return r != 0 ? r : order[a.id]! - order[b.id]!;
+      });
+    channels = sorted;
+    byId = {for (final c in sorted) c.id: c};
     notifyListeners();
   }
 

@@ -5,6 +5,7 @@ import 'package:video_player/video_player.dart';
 import 'app_scope.dart';
 import 'input.dart';
 import 'models.dart';
+import 'native.dart';
 import 'widgets.dart';
 
 /// Full-screen live player. Exactly one VideoPlayerController exists at a
@@ -27,6 +28,8 @@ class _PlayerScreenState extends State<PlayerScreen> {
   bool _failing = false;
   String? _error;
   Timer? _hide;
+  Timer? _audioTimer;
+  int _dir = 1; // last channel-switch direction, reused when auto-skipping
   late final OkDetector _ok = OkDetector(onShort: _onOkShort, onLong: _toggleFav);
 
   Channel get _ch => widget.channels[_i];
@@ -43,6 +46,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
   void dispose() {
     _gen++;
     _hide?.cancel();
+    _audioTimer?.cancel();
     _ok.dispose();
     final c = _c;
     _c = null;
@@ -53,6 +57,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
 
   Future<void> _play([int urlIdx = 0]) async {
     final gen = ++_gen;
+    _audioTimer?.cancel();
     final ch = _ch;
     final old = _c;
     old?.removeListener(_onTick);
@@ -84,6 +89,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
       if (!mounted || gen != _gen) return;
       setState(() => _loading = false);
       AppScope.of(context).user.markWatched(ch.id);
+      _watchAudio(gen);
     } catch (_) {
       if (!mounted || gen != _gen) return;
       _fail(urlIdx);
@@ -134,11 +140,73 @@ class _PlayerScreenState extends State<PlayerScreen> {
     }
   }
 
+  /// Next channel in [dir] that is not flagged "no audio" (null if none).
+  int? _nextGood(int dir) {
+    final n = widget.channels.length;
+    final user = AppScope.of(context).user;
+    for (var s = 1; s < n; s++) {
+      final j = (_i + dir * s) % n;
+      if (!user.isBad(widget.channels[j].id)) return j;
+    }
+    return null;
+  }
+
   void _switch(int delta) {
     final n = widget.channels.length;
     if (n < 2) return;
-    _i = (_i + delta + n) % n;
+    _dir = delta;
+    _i = _nextGood(delta) ?? (_i + delta + n) % n;
     _play();
+  }
+
+  /// Once the stream is really playing, check that an audio track is active.
+  /// If none opens for ~6 s of steady playback the channel has no usable audio.
+  void _watchAudio(int gen) {
+    _audioTimer?.cancel();
+    var silent = 0;
+    _audioTimer = Timer.periodic(const Duration(seconds: 1), (t) async {
+      if (!mounted || gen != _gen) {
+        t.cancel();
+        return;
+      }
+      final v = _c?.value;
+      if (v == null || !v.isPlaying || v.isBuffering) return; // judge only while playing
+      final active = await Native.audioActive();
+      if (!mounted || gen != _gen) {
+        t.cancel();
+        return;
+      }
+      if (active == null) {
+        t.cancel(); // can't check on this platform
+      } else if (active) {
+        t.cancel();
+        AppScope.of(context).user.clearBad(_ch.id);
+      } else if (++silent >= 6) {
+        t.cancel();
+        _noAudio();
+      }
+    });
+  }
+
+  void _noAudio() {
+    final ch = _ch;
+    if (_urlIdx + 1 < ch.urls.length) {
+      _play(_urlIdx + 1); // another feed of the same channel may have sound
+      return;
+    }
+    AppScope.of(context).user.markBad(ch.id);
+    final next = _nextGood(_dir);
+    if (next != null) {
+      toast(context, '${ch.name}: no audio, skipped');
+      _i = next;
+      _play();
+    } else {
+      setState(() {
+        _loading = false;
+        _error = 'This channel has no audio right now.';
+        _overlay = true;
+      });
+    }
   }
 
   void _toggleFav() {

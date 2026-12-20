@@ -1,9 +1,11 @@
+import 'dart:io' show Platform;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:video_player/video_player.dart';
 import 'app_scope.dart';
 import 'home_shell.dart';
+import 'native.dart';
 
 /// Set to false to silence the startup chime.
 const kStartupSound = true;
@@ -51,6 +53,10 @@ class _SplashScreenState extends State<SplashScreen>
   // Any failure is ignored; the intro simply plays silently.
   Future<void> _playChime() async {
     if (!kStartupSound) return;
+    if (Platform.isAndroid) {
+      await Native.playChime(); // Android MediaPlayer: reliable and loud enough
+      return;
+    }
     try {
       final p = VideoPlayerController.asset(
         'assets/sunny_chime.wav',
@@ -67,6 +73,7 @@ class _SplashScreenState extends State<SplashScreen>
   void _go() {
     if (_left || !mounted) return;
     _left = true;
+    Native.stopChime(); // no-op if it already finished
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 500),
@@ -138,10 +145,10 @@ class _SplashScreenState extends State<SplashScreen>
                               ),
                               const SizedBox(height: 10),
                               Text(
-                                'FREE INDIAN LIVE TV',
+                                'Live TV made by Sunny Gaikwad',
                                 style: TextStyle(
-                                  fontSize: 20,
-                                  letterSpacing: 7,
+                                  fontSize: 24,
+                                  letterSpacing: 3,
                                   color: Colors.white.withAlpha((140 * textOp).round()),
                                 ),
                               ),

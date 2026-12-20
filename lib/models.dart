@@ -1,7 +1,13 @@
 import 'dart:convert';
 
-const kCategories = ['news', 'movies', 'entertainment', 'sports', 'music'];
+const kCategories = ['news', 'music', 'movies', 'entertainment', 'sports'];
 const kLanguages = ['marathi', 'hindi', 'english'];
+
+/// Marathi first, then Hindi, then English.
+int langRank(String l) {
+  final i = kLanguages.indexOf(l);
+  return i < 0 ? kLanguages.length : i;
+}
 
 String titleCase(String s) =>
     s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);

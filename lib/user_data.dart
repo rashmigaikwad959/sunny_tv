@@ -2,17 +2,19 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'storage.dart';
 
-/// Favourites and recents. Only stable channel IDs are stored, so they are
-/// completely independent of catalog updates.
+/// Favourites, recents and "no audio" flags. Only stable channel IDs are
+/// stored, so everything is independent of catalog updates.
 class UserData extends ChangeNotifier {
-  UserData._(this._store, this._fav, this._recent);
+  UserData._(this._store, this._fav, this._recent, this._bad);
   final JsonStore _store;
   final List<String> _fav;
   final List<String> _recent;
+  final Map<String, int> _bad; // channel id -> epoch millis when flagged
   static const _maxRecent = 20;
+  static const _badHours = 4; // flags expire so a fixed channel gets re-tested
 
   static Future<UserData> load(JsonStore s) async {
-    List<String> read(String? text) {
+    List<String> readIds(String? text) {
       if (text == null) return [];
       try {
         final j = jsonDecode(text);
@@ -22,10 +24,26 @@ class UserData extends ChangeNotifier {
       return [];
     }
 
+    Map<String, int> readBad(String? text) {
+      final out = <String, int>{};
+      if (text == null) return out;
+      try {
+        final j = jsonDecode(text);
+        final m = j is Map ? j['bad'] : null;
+        if (m is Map) {
+          m.forEach((k, v) {
+            if (k is String && v is int) out[k] = v;
+          });
+        }
+      } catch (_) {}
+      return out;
+    }
+
     return UserData._(
       s,
-      read(await s.read('favourites.json')),
-      read(await s.read('recents.json')),
+      readIds(await s.read('favourites.json')),
+      readIds(await s.read('recents.json')),
+      readBad(await s.read('noaudio.json')),
     );
   }
 
@@ -38,7 +56,7 @@ class UserData extends ChangeNotifier {
     final removed = _fav.remove(id);
     if (!removed) _fav.insert(0, id);
     notifyListeners();
-    _save('favourites.json', _fav);
+    _save('favourites.json', {'ids': _fav});
     return !removed;
   }
 
@@ -47,12 +65,32 @@ class UserData extends ChangeNotifier {
     _recent.insert(0, id);
     if (_recent.length > _maxRecent) _recent.removeRange(_maxRecent, _recent.length);
     notifyListeners();
-    _save('recents.json', _recent);
+    _save('recents.json', {'ids': _recent});
   }
 
-  Future<void> _save(String file, List<String> ids) async {
+  /// True if this channel was recently found to have no audio.
+  bool isBad(String id) {
+    final t = _bad[id];
+    if (t == null) return false;
+    return DateTime.now().millisecondsSinceEpoch - t < _badHours * 3600 * 1000;
+  }
+
+  void markBad(String id) {
+    _bad[id] = DateTime.now().millisecondsSinceEpoch;
+    notifyListeners();
+    _save('noaudio.json', {'bad': _bad});
+  }
+
+  void clearBad(String id) {
+    if (_bad.remove(id) != null) {
+      notifyListeners();
+      _save('noaudio.json', {'bad': _bad});
+    }
+  }
+
+  Future<void> _save(String file, Object data) async {
     try {
-      await _store.write(file, jsonEncode({'ids': ids}));
+      await _store.write(file, jsonEncode(data));
     } catch (_) {}
   }
 }
